@@ -52,6 +52,8 @@ No entries yet.
 - [Square Footage Hub](https://squarefootagehub.com/) - Calculates rectangular and L-shaped room area from mixed feet and inches, then applies layout waste and rounds up to whole flooring or tile boxes. `Web` · **Price:** Free · **License:** Proprietary.
 - [WorkroomCalc](https://workroomcalc.co.uk/) - Estimates Roman blind finished size, fold layout, face and lining cuts, rods, rings, and cord from recess or exact measurements. `Web` `UK` · **Price:** Free · **License:** Proprietary.
 
+- [HomeCostCalcPro](https://homecostcalcpro.com/) - Estimates home building, renovation, and repair project costs with 24 free calculators. `Web` · **Price:** Free · **License:** Proprietary.
+
 ### Health and Fitness
 
 - [Army Fitness Test Calculator](https://www.armyfitnesstestcalculator.com/) - Scores the five Army Fitness Test events against the June 2025 scoring tables for general and combat standards, with calculators for alternate events and body fat. `Web` `US` · **Price:** Free · **License:** Proprietary.
