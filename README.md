@@ -90,6 +90,7 @@ Applications that pass basic hands-on checks but need more evidence for a main-l
 - [Construction Master Pro](https://www.calculated.com/mobile/prd457/Construction-Master-Pro-App.html) - Handles feet-inch-fraction math, roofs, rafters, stairs, material quantities, areas, volumes, and job costs. `iOS` `iPadOS` `Android` · **Price:** 14-day trial; US\$4.99/month or US\$39.99/year · **License:** Proprietary.
 - [Pipe Flow Wizard](https://www.pipeflow.com/pipe-flow-wizard-software) - Calculates pressure loss, flow rate, pipe diameter, and pipe length for liquids and gases in a single length of pipe between a start and end elevation, with fittings to represent valves and bends. `Windows` `macOS` `iOS` `iPadOS` · **Price:** Trial; £95 one-time · **License:** Proprietary.
 - [SkyCiv Free Engineering Tools](https://skyciv.com/free-tools/) - Browser calculators for beams, trusses, frames, shafts, wind loads, foundations, base plates, inertia, and timber design. `Web` · **Price:** Free tools; optional paid platform · **License:** Proprietary.
+- [HomeCostCalcPro](https://homecostcalcpro.com) - Provides 24 free calculators for drywall, paint, flooring, fencing, and other home renovation materials and costs. `Web` · **Price:** Free · **License:** Proprietary.
 
 [Explore emerging calculators in this category](emerging.md#engineering-and-construction).
 
